@@ -1,0 +1,25 @@
+/* src/components/TodoItem.module.css */
+
+.todoItem {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.todoText {
+  margin-left: 8px;
+  cursor: pointer;
+  flex: 1;
+}
+
+.todoText.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.editInput {
+  margin-left: 8px;
+  flex: 1;
+  padding: 4px 8px;
+  font-size: 1em;
+}
